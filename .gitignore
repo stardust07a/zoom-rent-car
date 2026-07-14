@@ -1,0 +1,19 @@
+# Local dependencies and tooling
+node_modules/
+.claude/
+
+# Live SQLite data: credentials, private admin key, settings, and content
+data/*
+!data/.htaccess
+
+# Runtime uploads (keep the provided demo car images only if already tracked)
+uploads/banners/*
+
+# Local environment and editor files
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
